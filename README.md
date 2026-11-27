@@ -1,7 +1,6 @@
 # data-contract
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-data-contract)](https://pypi.org/project/trysac-data-contract/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-data-contract)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u074-data-contract/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u074-data-contract/actions/workflows/ci.yml)
 
 Validate tabular datasets against a JSON data contract: schema, types, ranges, uniqueness, SQL-style row rules and a freshness SLA with an injected clock.
@@ -12,10 +11,12 @@ Pipelines break silently when an upstream team renames a column, sends nulls or 
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-data-contract
+pip install "git+https://github.com/Trysac/u074-data-contract"
 # or
-uv add trysac-data-contract
+uv add "git+https://github.com/Trysac/u074-data-contract"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
