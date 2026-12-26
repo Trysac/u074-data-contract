@@ -25,7 +25,7 @@
 
 ## Supply chain
 
-No runtime dependencies. Dependabot weekly updates, actions pinned to major versions, minimal workflow permissions, and `gitleaks` in the local gates and in CI.
+No runtime dependencies. Actions pinned to major versions, minimal workflow permissions, and `gitleaks` in the local gates and in CI.
 
 ## Publishing
 
